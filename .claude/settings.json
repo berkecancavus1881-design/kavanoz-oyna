@@ -1,0 +1,6 @@
+{
+  "autoCompactWindow": 900000,
+  "env": {
+    "CLAUDE_CODE_AUTO_COMPACT_WINDOW": "900000"
+  }
+}
